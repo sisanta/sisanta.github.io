@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Nombre",
-            "value": "Clásico con forma de copo de nieve o flor"
+            "value": "Clásico con forma de copo de nieve o flor (CT 36 ARJEU)"
         },
         {
             "name": "Marca",
@@ -22,7 +22,7 @@
         },
         {
             "name": "Fecha",
-            "value": "08/02/2024"
+            "value": "8/2/24"
         },
         {
             "name": "Clasificación",
@@ -58,10 +58,10 @@
         },
         {
             "name": "Fecha del cambio",
-            "value": "8/2/24 17:48"
+            "value": "29/10/26 18:10"
         }
     ],
-    "main_title": "Clásico con forma de copo de nieve o flor",
+    "main_title": "Clásico con forma de copo de nieve o flor (CT 36 ARJEU)",
     "sub_title": "",
     "thumbnail_big": "db/99_toys/thumbnail_big",
     "thumbnail_mini": "db/99_toys/thumbnail_small"
