@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Nombre",
-            "value": "???Desconocido (6 rompecabezas metálicos)"
+            "value": "6 rompecabezas metálicos"
         },
         {
             "name": "Marca",
@@ -22,7 +22,7 @@
         },
         {
             "name": "Fecha",
-            "value": "27/09/2024"
+            "value": "27/9/24"
         },
         {
             "name": "Clasificación",
@@ -50,7 +50,7 @@
         },
         {
             "name": "Comentario",
-            "value": ""
+            "value": "https://tabacopedia.com/es/retos/#_"
         },
         {
             "name": "Fecha de creación",
@@ -58,10 +58,10 @@
         },
         {
             "name": "Fecha del cambio",
-            "value": "27/9/24 19:51"
+            "value": "26/11/26 16:55"
         }
     ],
-    "main_title": "???Desconocido (6 rompecabezas metálicos)",
+    "main_title": "6 rompecabezas metálicos",
     "sub_title": "",
     "thumbnail_big": "db/523_toys/thumbnail_big",
     "thumbnail_mini": "db/523_toys/thumbnail_small"
