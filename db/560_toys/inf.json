@@ -10,7 +10,7 @@
         },
         {
             "name": "Tipo",
-            "value": "Calculadora"
+            "value": "Regla de cálculo"
         },
         {
             "name": "País",
@@ -22,7 +22,7 @@
         },
         {
             "name": "Fecha",
-            "value": "11/10/2024"
+            "value": "11/10/24"
         },
         {
             "name": "Clasificación",
@@ -58,7 +58,7 @@
         },
         {
             "name": "Fecha del cambio",
-            "value": "11/10/24 21:40"
+            "value": "30/11/26 0:32"
         }
     ],
     "main_title": "Circunferencia Calculadora",
