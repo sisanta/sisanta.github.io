@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Nombre",
-            "value": "!!!!!!!!!!!2x3x3 Banana Cube"
+            "value": "2x3x3 Banana Cube"
         },
         {
             "name": "Marca",
@@ -58,11 +58,11 @@
         },
         {
             "name": "Fecha del cambio",
-            "value": "18/4/26 1:45"
+            "value": "29/10/26 17:34"
         }
     ],
-    "main_title": "!!!!!!!!!!!2x3x3 Banana Cube",
+    "main_title": "2x3x3 Banana Cube",
     "sub_title": "Fanxin",
-    "thumbnail_big": "",
-    "thumbnail_mini": ""
+    "thumbnail_big": "db/747_toys/thumbnail_big",
+    "thumbnail_mini": "db/747_toys/thumbnail_small"
 }
