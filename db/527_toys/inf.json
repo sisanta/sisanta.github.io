@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Nombre",
-            "value": "?Pesacartas plegable"
+            "value": "Pesacartas plegable"
         },
         {
             "name": "Marca",
@@ -22,7 +22,7 @@
         },
         {
             "name": "Fecha",
-            "value": "29/09/2024"
+            "value": "29/9/24"
         },
         {
             "name": "Clasificación",
@@ -50,7 +50,7 @@
         },
         {
             "name": "Comentario",
-            "value": ""
+            "value": "https://en-clase.ideal.es/elemento-de-la-semana-del-museo-de-ciencias-del-ies-padre-suarez-149-pesacartas/"
         },
         {
             "name": "Fecha de creación",
@@ -58,10 +58,10 @@
         },
         {
             "name": "Fecha del cambio",
-            "value": "29/9/24 20:28"
+            "value": "1/9/26 21:53"
         }
     ],
-    "main_title": "?Pesacartas plegable",
+    "main_title": "Pesacartas plegable",
     "sub_title": "",
     "thumbnail_big": "db/527_toys/thumbnail_big",
     "thumbnail_mini": "db/527_toys/thumbnail_small"
