@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Nombre",
-            "value": "?Pesacartas bilateral"
+            "value": "Pesacartas bilateral"
         },
         {
             "name": "Marca",
@@ -22,7 +22,7 @@
         },
         {
             "name": "Fecha",
-            "value": "02/10/2024"
+            "value": "2/10/24"
         },
         {
             "name": "Clasificación",
@@ -58,10 +58,10 @@
         },
         {
             "name": "Fecha del cambio",
-            "value": "2/10/24 19:07"
+            "value": "1/9/26 21:54"
         }
     ],
-    "main_title": "?Pesacartas bilateral",
+    "main_title": "Pesacartas bilateral",
     "sub_title": "",
     "thumbnail_big": "db/529_toys/thumbnail_big",
     "thumbnail_mini": "db/529_toys/thumbnail_small"
