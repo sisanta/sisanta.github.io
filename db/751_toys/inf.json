@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Nombre",
-            "value": "!!!!!!!!!!!!!Turbina"
+            "value": "Turbina"
         },
         {
             "name": "Marca",
@@ -58,11 +58,11 @@
         },
         {
             "name": "Fecha del cambio",
-            "value": "20/4/26 17:59"
+            "value": "29/10/26 17:59"
         }
     ],
-    "main_title": "!!!!!!!!!!!!!Turbina",
+    "main_title": "Turbina",
     "sub_title": "",
-    "thumbnail_big": "",
-    "thumbnail_mini": ""
+    "thumbnail_big": "db/751_toys/thumbnail_big",
+    "thumbnail_mini": "db/751_toys/thumbnail_small"
 }
