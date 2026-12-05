@@ -1,0 +1,68 @@
+{
+    "fields": [
+        {
+            "name": "Nombre",
+            "value": "Casio fx-2000"
+        },
+        {
+            "name": "Marca",
+            "value": "Casio"
+        },
+        {
+            "name": "Tipo",
+            "value": "Calculadora"
+        },
+        {
+            "name": "País",
+            "value": "Japón"
+        },
+        {
+            "name": "Tipo de material",
+            "value": ""
+        },
+        {
+            "name": "Fecha",
+            "value": "3/12/26"
+        },
+        {
+            "name": "Clasificación",
+            "value": "0 %"
+        },
+        {
+            "name": "Dimensiones",
+            "value": ""
+        },
+        {
+            "name": "Número de copias",
+            "value": ""
+        },
+        {
+            "name": "Estado",
+            "value": ""
+        },
+        {
+            "name": "Precio de compra",
+            "value": ""
+        },
+        {
+            "name": "Precio actual",
+            "value": ""
+        },
+        {
+            "name": "Comentario",
+            "value": "https://www.calcuseum.com/scrapbook/BONUS/08277/1.htm"
+        },
+        {
+            "name": "Fecha de creación",
+            "value": "3/12/26 17:39"
+        },
+        {
+            "name": "Fecha del cambio",
+            "value": "3/12/26 17:39"
+        }
+    ],
+    "main_title": "Casio fx-2000",
+    "sub_title": "Casio",
+    "thumbnail_big": "db/809_toys/thumbnail_big",
+    "thumbnail_mini": "db/809_toys/thumbnail_small"
+}

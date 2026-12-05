@@ -1,0 +1,68 @@
+{
+    "fields": [
+        {
+            "name": "Nombre",
+            "value": "Citizen SRP-45 programmable scientific pocket calculator"
+        },
+        {
+            "name": "Marca",
+            "value": "Citizen"
+        },
+        {
+            "name": "Tipo",
+            "value": "Calculadora"
+        },
+        {
+            "name": "País",
+            "value": "Taiwan"
+        },
+        {
+            "name": "Tipo de material",
+            "value": ""
+        },
+        {
+            "name": "Fecha",
+            "value": "30/11/26"
+        },
+        {
+            "name": "Clasificación",
+            "value": "0 %"
+        },
+        {
+            "name": "Dimensiones",
+            "value": ""
+        },
+        {
+            "name": "Número de copias",
+            "value": ""
+        },
+        {
+            "name": "Estado",
+            "value": ""
+        },
+        {
+            "name": "Precio de compra",
+            "value": ""
+        },
+        {
+            "name": "Precio actual",
+            "value": ""
+        },
+        {
+            "name": "Comentario",
+            "value": "https://www.hpmuseum.org/forum/post-66222.html"
+        },
+        {
+            "name": "Fecha de creación",
+            "value": "30/11/26 17:29"
+        },
+        {
+            "name": "Fecha del cambio",
+            "value": "30/11/26 17:29"
+        }
+    ],
+    "main_title": "Citizen SRP-45 programmable scientific pocket calculator",
+    "sub_title": "Citizen",
+    "thumbnail_big": "db/800_toys/thumbnail_big",
+    "thumbnail_mini": "db/800_toys/thumbnail_small"
+}
