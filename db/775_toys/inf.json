@@ -1,0 +1,68 @@
+{
+    "fields": [
+        {
+            "name": "Nombre",
+            "value": "Decimo 2001-e \"electronic slide rule extraordinary\""
+        },
+        {
+            "name": "Marca",
+            "value": "Decimo"
+        },
+        {
+            "name": "Tipo",
+            "value": "Calculadora"
+        },
+        {
+            "name": "País",
+            "value": "Hong Kong"
+        },
+        {
+            "name": "Tipo de material",
+            "value": ""
+        },
+        {
+            "name": "Fecha",
+            "value": "26/10/26"
+        },
+        {
+            "name": "Clasificación",
+            "value": "0 %"
+        },
+        {
+            "name": "Dimensiones",
+            "value": ""
+        },
+        {
+            "name": "Número de copias",
+            "value": ""
+        },
+        {
+            "name": "Estado",
+            "value": ""
+        },
+        {
+            "name": "Precio de compra",
+            "value": ""
+        },
+        {
+            "name": "Precio actual",
+            "value": ""
+        },
+        {
+            "name": "Comentario",
+            "value": "http://www.vintagebritishcalculators.info/html/2001-e.html"
+        },
+        {
+            "name": "Fecha de creación",
+            "value": "26/10/26 18:05"
+        },
+        {
+            "name": "Fecha del cambio",
+            "value": "26/10/26 18:05"
+        }
+    ],
+    "main_title": "Decimo 2001-e \"electronic slide rule extraordinary\"",
+    "sub_title": "Decimo",
+    "thumbnail_big": "db/775_toys/thumbnail_big",
+    "thumbnail_mini": "db/775_toys/thumbnail_small"
+}

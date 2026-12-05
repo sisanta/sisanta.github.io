@@ -1,0 +1,68 @@
+{
+    "fields": [
+        {
+            "name": "Nombre",
+            "value": "2x2x2 YJ TianYuan O2 cube v3"
+        },
+        {
+            "name": "Marca",
+            "value": "YJ"
+        },
+        {
+            "name": "Tipo",
+            "value": "Rubik"
+        },
+        {
+            "name": "País",
+            "value": ""
+        },
+        {
+            "name": "Tipo de material",
+            "value": ""
+        },
+        {
+            "name": "Fecha",
+            "value": "9/11/26"
+        },
+        {
+            "name": "Clasificación",
+            "value": "0 %"
+        },
+        {
+            "name": "Dimensiones",
+            "value": ""
+        },
+        {
+            "name": "Número de copias",
+            "value": ""
+        },
+        {
+            "name": "Estado",
+            "value": ""
+        },
+        {
+            "name": "Precio de compra",
+            "value": ""
+        },
+        {
+            "name": "Precio actual",
+            "value": ""
+        },
+        {
+            "name": "Comentario",
+            "value": "https://www.losmundosderubik.es/es/modificaciones-3x3/1528-yj-tianyuan-o2-cube-v3-6970774553566.html"
+        },
+        {
+            "name": "Fecha de creación",
+            "value": "9/11/26 18:08"
+        },
+        {
+            "name": "Fecha del cambio",
+            "value": "9/11/26 18:09"
+        }
+    ],
+    "main_title": "2x2x2 YJ TianYuan O2 cube v3",
+    "sub_title": "YJ",
+    "thumbnail_big": "db/784_toys/thumbnail_big",
+    "thumbnail_mini": "db/784_toys/thumbnail_small"
+}
