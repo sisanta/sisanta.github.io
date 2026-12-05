@@ -1,0 +1,68 @@
+{
+    "fields": [
+        {
+            "name": "Nombre",
+            "value": "3x3x3 cubo edición oficial del Real Sporting de Gijón"
+        },
+        {
+            "name": "Marca",
+            "value": "Rubik"
+        },
+        {
+            "name": "Tipo",
+            "value": "Rubik"
+        },
+        {
+            "name": "País",
+            "value": ""
+        },
+        {
+            "name": "Tipo de material",
+            "value": ""
+        },
+        {
+            "name": "Fecha",
+            "value": "4/12/26"
+        },
+        {
+            "name": "Clasificación",
+            "value": "0 %"
+        },
+        {
+            "name": "Dimensiones",
+            "value": ""
+        },
+        {
+            "name": "Número de copias",
+            "value": ""
+        },
+        {
+            "name": "Estado",
+            "value": ""
+        },
+        {
+            "name": "Precio de compra",
+            "value": ""
+        },
+        {
+            "name": "Precio actual",
+            "value": ""
+        },
+        {
+            "name": "Comentario",
+            "value": "https://www.amazon.es/dp/B093PT7KS8?tag=figurasdefutbol-21&linkCode=ogi&th=1&psc=1"
+        },
+        {
+            "name": "Fecha de creación",
+            "value": "4/12/26 21:24"
+        },
+        {
+            "name": "Fecha del cambio",
+            "value": "4/12/26 21:24"
+        }
+    ],
+    "main_title": "3x3x3 cubo edición oficial del Real Sporting de Gijón",
+    "sub_title": "Rubik",
+    "thumbnail_big": "db/830_toys/thumbnail_big",
+    "thumbnail_mini": "db/830_toys/thumbnail_small"
+}

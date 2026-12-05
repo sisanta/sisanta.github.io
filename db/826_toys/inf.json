@@ -1,0 +1,68 @@
+{
+    "fields": [
+        {
+            "name": "Nombre",
+            "value": "Caja secreta de Budapest (o caja secreta húngara)"
+        },
+        {
+            "name": "Marca",
+            "value": ""
+        },
+        {
+            "name": "Tipo",
+            "value": "Rompecabezas"
+        },
+        {
+            "name": "País",
+            "value": "Hungría"
+        },
+        {
+            "name": "Tipo de material",
+            "value": ""
+        },
+        {
+            "name": "Fecha",
+            "value": "4/12/26"
+        },
+        {
+            "name": "Clasificación",
+            "value": "0 %"
+        },
+        {
+            "name": "Dimensiones",
+            "value": ""
+        },
+        {
+            "name": "Número de copias",
+            "value": ""
+        },
+        {
+            "name": "Estado",
+            "value": ""
+        },
+        {
+            "name": "Precio de compra",
+            "value": ""
+        },
+        {
+            "name": "Precio actual",
+            "value": ""
+        },
+        {
+            "name": "Comentario",
+            "value": "https://transylvanyart.com/hungarian-puzzle-boxes-wholesale"
+        },
+        {
+            "name": "Fecha de creación",
+            "value": "4/12/26 20:56"
+        },
+        {
+            "name": "Fecha del cambio",
+            "value": "4/12/26 20:56"
+        }
+    ],
+    "main_title": "Caja secreta de Budapest (o caja secreta húngara)",
+    "sub_title": "",
+    "thumbnail_big": "db/826_toys/thumbnail_big",
+    "thumbnail_mini": "db/826_toys/thumbnail_small"
+}

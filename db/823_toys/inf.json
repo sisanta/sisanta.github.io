@@ -1,0 +1,68 @@
+{
+    "fields": [
+        {
+            "name": "Nombre",
+            "value": "Esfera Wisdom Ball Avanzado (o Bola de la Sabiduría Avanzado)"
+        },
+        {
+            "name": "Marca",
+            "value": ""
+        },
+        {
+            "name": "Tipo",
+            "value": "Rompecabezas"
+        },
+        {
+            "name": "País",
+            "value": ""
+        },
+        {
+            "name": "Tipo de material",
+            "value": ""
+        },
+        {
+            "name": "Fecha",
+            "value": "4/12/26"
+        },
+        {
+            "name": "Clasificación",
+            "value": "0 %"
+        },
+        {
+            "name": "Dimensiones",
+            "value": ""
+        },
+        {
+            "name": "Número de copias",
+            "value": ""
+        },
+        {
+            "name": "Estado",
+            "value": ""
+        },
+        {
+            "name": "Precio de compra",
+            "value": ""
+        },
+        {
+            "name": "Precio actual",
+            "value": ""
+        },
+        {
+            "name": "Comentario",
+            "value": "https://www.juegosbesa.com/es/esferas/2763-esfera-wisdoma-ball-avanzada.html"
+        },
+        {
+            "name": "Fecha de creación",
+            "value": "4/12/26 20:35"
+        },
+        {
+            "name": "Fecha del cambio",
+            "value": "4/12/26 20:35"
+        }
+    ],
+    "main_title": "Esfera Wisdom Ball Avanzado (o Bola de la Sabiduría Avanzado)",
+    "sub_title": "",
+    "thumbnail_big": "db/823_toys/thumbnail_big",
+    "thumbnail_mini": "db/823_toys/thumbnail_small"
+}

@@ -1,0 +1,68 @@
+{
+    "fields": [
+        {
+            "name": "Nombre",
+            "value": "Puzle de panal / Hexagon Wooden Puzzle"
+        },
+        {
+            "name": "Marca",
+            "value": ""
+        },
+        {
+            "name": "Tipo",
+            "value": "Rompecabezas"
+        },
+        {
+            "name": "País",
+            "value": ""
+        },
+        {
+            "name": "Tipo de material",
+            "value": ""
+        },
+        {
+            "name": "Fecha",
+            "value": "4/12/26"
+        },
+        {
+            "name": "Clasificación",
+            "value": "0 %"
+        },
+        {
+            "name": "Dimensiones",
+            "value": ""
+        },
+        {
+            "name": "Número de copias",
+            "value": ""
+        },
+        {
+            "name": "Estado",
+            "value": ""
+        },
+        {
+            "name": "Precio de compra",
+            "value": ""
+        },
+        {
+            "name": "Precio actual",
+            "value": ""
+        },
+        {
+            "name": "Comentario",
+            "value": "https://www.small-foot.de/es/puzzle-educativo-de-madera-hexagono/11729"
+        },
+        {
+            "name": "Fecha de creación",
+            "value": "4/12/26 21:16"
+        },
+        {
+            "name": "Fecha del cambio",
+            "value": "4/12/26 21:16"
+        }
+    ],
+    "main_title": "Puzle de panal / Hexagon Wooden Puzzle",
+    "sub_title": "",
+    "thumbnail_big": "db/829_toys/thumbnail_big",
+    "thumbnail_mini": "db/829_toys/thumbnail_small"
+}
