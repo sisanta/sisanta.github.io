@@ -1,0 +1,68 @@
+{
+    "fields": [
+        {
+            "name": "Nombre",
+            "value": "Rompecabezas de alambre metálico"
+        },
+        {
+            "name": "Marca",
+            "value": ""
+        },
+        {
+            "name": "Tipo",
+            "value": "Rompecabezas"
+        },
+        {
+            "name": "País",
+            "value": ""
+        },
+        {
+            "name": "Tipo de material",
+            "value": ""
+        },
+        {
+            "name": "Fecha",
+            "value": "26/11/26"
+        },
+        {
+            "name": "Clasificación",
+            "value": "0 %"
+        },
+        {
+            "name": "Dimensiones",
+            "value": ""
+        },
+        {
+            "name": "Número de copias",
+            "value": ""
+        },
+        {
+            "name": "Estado",
+            "value": ""
+        },
+        {
+            "name": "Precio de compra",
+            "value": ""
+        },
+        {
+            "name": "Precio actual",
+            "value": ""
+        },
+        {
+            "name": "Comentario",
+            "value": "https://www.happypuzzle.co.uk/family-puzzles-and-games/brainteasers/professors-mini-puzzle-mind-muddler"
+        },
+        {
+            "name": "Fecha de creación",
+            "value": "26/11/26 16:57"
+        },
+        {
+            "name": "Fecha del cambio",
+            "value": "26/11/26 16:57"
+        }
+    ],
+    "main_title": "Rompecabezas de alambre metálico",
+    "sub_title": "",
+    "thumbnail_big": "db/788_toys/thumbnail_big",
+    "thumbnail_mini": "db/788_toys/thumbnail_small"
+}
