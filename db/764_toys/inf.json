@@ -10,7 +10,7 @@
         },
         {
             "name": "Tipo",
-            "value": "Rompecabezas"
+            "value": "Rubik"
         },
         {
             "name": "País",
@@ -22,7 +22,7 @@
         },
         {
             "name": "Fecha",
-            "value": "21/05/2026"
+            "value": "21/5/26"
         },
         {
             "name": "Clasificación",
@@ -58,7 +58,7 @@
         },
         {
             "name": "Fecha del cambio",
-            "value": "21/5/26 17:19"
+            "value": "26/11/26 17:21"
         }
     ],
     "main_title": "Molecube",
