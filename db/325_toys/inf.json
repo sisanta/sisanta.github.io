@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Nombre",
-            "value": "?Cortauñas en moneda española"
+            "value": "Cortauñas en moneda española / Navaja tipo moneda"
         },
         {
             "name": "Marca",
@@ -22,7 +22,7 @@
         },
         {
             "name": "Fecha",
-            "value": "11/03/2024"
+            "value": "11/3/24"
         },
         {
             "name": "Clasificación",
@@ -50,7 +50,7 @@
         },
         {
             "name": "Comentario",
-            "value": ""
+            "value": "http://aceroycuero.blogspot.com/2016/06/navaja-tipo-moneda.html"
         },
         {
             "name": "Fecha de creación",
@@ -58,10 +58,10 @@
         },
         {
             "name": "Fecha del cambio",
-            "value": "11/3/24 21:45"
+            "value": "1/9/26 21:58"
         }
     ],
-    "main_title": "?Cortauñas en moneda española",
+    "main_title": "Cortauñas en moneda española / Navaja tipo moneda",
     "sub_title": "",
     "thumbnail_big": "db/325_toys/thumbnail_big",
     "thumbnail_mini": "db/325_toys/thumbnail_small"
